@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/backnotprop/pstack",
+  "commit": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "license": "MIT",
+  "files": {
+    "PSTACK-LICENSE.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "skills/automate-me/agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "skills/automate-me/SKILL.md": "de617d8fd3ad5b1faec229968c13104b5fc836700278d3e0a42c898306a1bf7e",
+    "skills/create-verification-skill/agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "skills/create-verification-skill/references/feature-map-example/create-note.md": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
+    "skills/create-verification-skill/references/feature-map-example/README.md": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
+    "skills/create-verification-skill/references/feature-map-example/search.md": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
+    "skills/create-verification-skill/SKILL.md": "2d4b3faebad597ce9118f7522c805e22d6c86441155bf70ea1edc9961b9890cc",
+    "skills/maintain-verification-skill/agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "skills/maintain-verification-skill/SKILL.md": "491020fc14b1c3b43a3ec9c1deccba1d17b3ca68403c372eb27aeffde24a596f",
+    "skills/pstack-eval/agents/openai.yaml": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+    "skills/pstack-eval/SKILL.md": "4969f28f6df0fcf57f6726073508fc36d5fb27d7699f05e53b53573edcf01a3b",
+    "skills/reflect/agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "skills/reflect/SKILL.md": "9ee782743bd9e49111d191beefd19972fccbb588de0e16567cf3e70fae16570e",
+    "skills/unslop/agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "skills/unslop/SKILL.md": "819c68ca1c85e77ba28ffce7059986489704751bc2e59398cf6ee3ad2a420a7b",
+    "skills/project-handoff/SKILL.md": "89a1099d10dd36deb45497fce03eba85cec22e4e9881a4069487d0f5b585d39e",
+    "skills/project-handoff/scripts/ledger.py": "3252fdb078e8002144556c6718a60e2ec78621b1c9ef223725ac4cb4ef700032",
+    "skills/project-handoff/agents/openai.yaml": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+  },
+  "local_additions": {
+    "version": "4",
+    "description": "Project-local goal ledger and human-approved scoped learning; six adapted skills with explicit invocation."
+  }
+}
